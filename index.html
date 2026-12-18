@@ -1,0 +1,527 @@
+<!DOCTYPE html>
+<html lang="es-CL">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cristian Troncoso · Corredor de Propiedades en Talca y la Región del Maule</title>
+<meta name="description" content="Corredor de propiedades independiente en Talca. Venta y arriendo de casas, parcelas y terrenos en Talca, Colbún, San Clemente, Linares y el Maule. Estudio de título antes de publicar y defectos declarados por escrito.">
+<meta property="og:title" content="Cristian Troncoso · Corredor de Propiedades">
+<meta property="og:description" content="Venta y arriendo en Talca y la Región del Maule. Estudio de título antes de publicar.">
+<meta property="og:image" content="hero.webp">
+<meta name="theme-color" content="#1B2A4A">
+<link rel="icon" type="image/webp" href="mono_oro.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600&family=Cormorant+Garamond:ital,wght@0,500;1,500&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"RealEstateAgent","name":"Cristian Troncoso Corredor de Propiedades","telephone":"+56940694071","email":"ctroncosoc5@gmail.com","address":{"@type":"PostalAddress","streetAddress":"2 Sur 870, Of. 1007","addressLocality":"Talca","addressRegion":"Maule","addressCountry":"CL"},"areaServed":["Talca","Colbún","San Clemente","Linares","San Javier","Maule","Pelarco","Pencahue","Yerbas Buenas"],"sameAs":["https://www.instagram.com/cr.troncoso","https://www.tiktok.com/@corredor.propiedades","https://www.facebook.com/profile.php?id=61595441684836"]}
+</script>
+<style>
+:root{--navy:#1B2A4A;--navy-d:#111c33;--oro:#B8944D;--oro-c:#E8C77A;--oro-p:#967437;--marfil:#F5F3EE;--tinta:#1c1f26;--gris:#5d6472;--linea:#e4ded1}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Jost',system-ui,sans-serif;color:var(--tinta);background:var(--marfil);font-size:17px;line-height:1.65;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit}
+.wrap{max-width:1200px;margin:0 auto;padding:0 28px}
+.kicker{font-size:12px;letter-spacing:.32em;text-transform:uppercase;color:var(--oro-p);font-weight:500;display:flex;align-items:center;gap:14px}
+.kicker::before{content:"";width:34px;height:1px;background:currentColor}
+.on-dark .kicker{color:var(--oro)}
+h1,h2,h3{font-weight:500;line-height:1.12;color:var(--navy)}
+h2{font-family:'Cormorant Garamond',serif;font-size:clamp(34px,4.4vw,54px);margin:18px 0 20px;letter-spacing:-.01em}
+h2 em{font-style:italic;color:var(--oro-p)}
+.lead{font-size:19px;color:var(--gris);font-weight:300;max-width:640px}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:15px 28px;font-size:14px;font-weight:500;letter-spacing:.14em;text-transform:uppercase;text-decoration:none;border-radius:2px;transition:.25s;cursor:pointer;border:0;font-family:inherit}
+.btn-oro{background:var(--oro);color:var(--navy-d)}
+.btn-oro:hover{background:var(--oro-c)}
+.btn-line{border:1px solid rgba(255,255,255,.45);color:#fff}
+.btn-line:hover{border-color:var(--oro);color:var(--oro-c)}
+.btn-navy{background:var(--navy);color:#fff}
+.btn-navy:hover{background:var(--navy-d)}
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .9s ease,transform .9s ease}
+.reveal.in{opacity:1;transform:none}
+
+/* NAV */
+header.nav{position:fixed;inset:0 0 auto 0;z-index:50;transition:.35s}
+header.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:86px;transition:.35s}
+header.nav.solid{background:rgba(17,28,51,.96);backdrop-filter:blur(8px);box-shadow:0 1px 0 rgba(184,148,77,.25)}
+header.nav.solid .wrap{height:70px}
+.logo{display:flex;align-items:center;gap:14px;text-decoration:none}
+.logo img{height:52px;width:auto;transition:.35s}
+header.nav.solid .logo img{height:42px}
+.logo b{display:block;font-family:"Cinzel",serif;font-weight:500;color:#fff;font-size:19px;letter-spacing:.12em;line-height:1.1}
+.logo small{display:block;font-size:10.5px;letter-spacing:.34em;text-transform:uppercase;color:var(--oro-c);margin-top:3px}
+.menu{display:flex;align-items:center;gap:34px}
+.menu a{color:#e6e9ef;text-decoration:none;font-size:13px;letter-spacing:.18em;text-transform:uppercase}
+.menu a:hover{color:var(--oro-c)}
+.menu .btn{padding:11px 20px;font-size:12px}
+
+/* HERO */
+.hero{position:relative;min-height:100vh;display:flex;align-items:flex-end;color:#fff;overflow:hidden;background:var(--navy-d)}
+.hero .bg{position:absolute;inset:0;background:url(hero.webp) 70% 50%/cover;transform:scale(1.08);animation:zoom 18s ease-out forwards}
+@keyframes zoom{to{transform:scale(1)}}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(17,28,51,.94) 0%,rgba(17,28,51,.78) 42%,rgba(17,28,51,.25) 100%),linear-gradient(0deg,rgba(17,28,51,.9) 0%,transparent 45%)}
+.hero .wrap{position:relative;z-index:2;padding-bottom:70px;padding-top:150px;width:100%}
+.hero h1{font-family:'Cormorant Garamond',serif;font-size:clamp(44px,6.6vw,88px);color:#fff;max-width:880px;margin:26px 0 26px;letter-spacing:-.015em;line-height:1.02}
+.hero h1 em{color:var(--oro-c);font-style:italic}
+.hero p{font-size:20px;font-weight:300;color:#d0d6e2;max-width:600px;margin-bottom:40px}
+.hero .ctas{display:flex;gap:16px;flex-wrap:wrap}
+.trust{position:relative;z-index:2;display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid rgba(184,148,77,.35);margin-top:70px}
+.trust div{padding:24px 22px 0 0;font-size:14px;color:#c3cad8;line-height:1.45}
+.trust b{display:block;font-family:'Cinzel',serif;font-weight:500;color:var(--oro-c);font-size:15px;letter-spacing:.08em;margin-bottom:6px}
+
+/* METODO */
+section{padding:120px 0}
+.metodo .head{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:end;margin-bottom:70px}
+.pasos{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--linea)}
+.paso{padding:36px 28px 10px 0;position:relative}
+.paso .n{font-family:'Cinzel',serif;font-size:46px;color:var(--oro);line-height:1;margin-bottom:22px;opacity:.85}
+.paso h3{font-size:20px;margin-bottom:10px;font-weight:500}
+.paso p{color:var(--gris);font-size:15.5px}
+
+/* DESTACADA */
+.destacada{background:var(--navy);color:#fff}
+.destacada h2,.destacada h3{color:#fff}
+.destacada h2 em{color:var(--oro-c)}
+.dest-grid{display:grid;grid-template-columns:1.45fr 1fr;gap:60px;align-items:start}
+.galeria{display:grid;grid-template-columns:repeat(3,1fr);grid-template-rows:300px 170px;gap:10px}
+.galeria button{border:0;padding:0;cursor:zoom-in;overflow:hidden;background:#000;position:relative}
+.galeria img{width:100%;height:100%;object-fit:cover;transition:transform .8s ease,opacity .3s}
+.galeria button:hover img{transform:scale(1.06)}
+.galeria button:first-child{grid-column:1/3;grid-row:1}
+.galeria button:nth-child(2){grid-column:3;grid-row:1}
+.badge{position:absolute;left:14px;top:14px;background:var(--oro);color:var(--navy-d);font-size:11px;letter-spacing:.2em;text-transform:uppercase;padding:6px 12px;font-weight:600}
+.ficha .precio{font-family:'Cinzel',serif;font-size:40px;color:var(--oro-c);margin:8px 0 26px;letter-spacing:.03em}
+.ficha dl{display:grid;grid-template-columns:1fr 1fr;border-top:1px solid rgba(255,255,255,.14);margin-bottom:32px}
+.ficha dl div{padding:16px 0;border-bottom:1px solid rgba(255,255,255,.14)}
+.ficha dt{font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--oro)}
+.ficha dd{font-size:17px;color:#e8ebf1}
+.ficha p.desc{color:#c3cad8;font-weight:300;margin-bottom:30px}
+
+/* CARTERA */
+.cartera-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;margin-top:56px}
+.prop{background:#fff;border:1px solid var(--linea);display:flex;flex-direction:column;transition:.35s;position:relative;overflow:hidden}
+.prop:hover{transform:translateY(-6px);box-shadow:0 22px 46px -22px rgba(27,42,74,.35)}
+.prop .top{height:190px;background:var(--navy);position:relative;overflow:hidden;display:flex;align-items:flex-end;padding:22px 26px}
+.prop .top::before{content:"";position:absolute;right:-30px;top:-20px;width:190px;height:200px;background:url(mono_oro.webp) center/contain no-repeat;opacity:.13}
+.prop .top.foto::before{display:none}
+.prop .top.foto{background-size:cover;background-position:center}
+.prop .top.foto::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(17,28,51,.85),rgba(17,28,51,.1) 70%)}
+.prop .tipo{position:relative;z-index:1;font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:var(--oro-c)}
+.prop .body{padding:24px 26px 26px;display:flex;flex-direction:column;flex:1}
+.prop h3{font-size:21px;margin-bottom:12px}
+.prop ul{list-style:none;color:var(--gris);font-size:15px;flex:1;margin-bottom:20px}
+.prop li{padding:5px 0;border-bottom:1px dashed var(--linea)}
+.prop .row{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.prop .precio{font-family:'Cinzel',serif;font-size:22px;color:var(--navy)}
+.prop .nota{font-size:13px;color:#8a7650;margin:-6px 0 16px;line-height:1.4}
+.prop a.go{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--oro-p);text-decoration:none;font-weight:600;white-space:nowrap}
+.prop a.go:hover{color:var(--navy)}
+.prop.busca{grid-column:span 2}
+@media(max-width:620px){.prop.busca{grid-column:auto}}
+.prop.busca .body{padding:40px 44px}
+.aviso{margin-top:30px;font-size:14px;color:var(--gris)}
+
+/* SOBRE MI */
+.sobre{background:#fff}
+.sobre-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:80px;align-items:center}
+.retrato{position:relative}
+.retrato img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:30% 20%}
+.retrato::before{content:"";position:absolute;inset:-18px 18px 18px -18px;border:1px solid var(--oro);z-index:0}
+.retrato img{position:relative;z-index:1}
+.retrato .pie{position:absolute;z-index:2;right:-1px;bottom:28px;background:var(--navy);color:#fff;padding:16px 22px;font-size:13px;letter-spacing:.16em;text-transform:uppercase}
+.retrato .pie b{color:var(--oro-c);font-weight:500}
+.cita{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:27px;line-height:1.35;color:var(--navy);border-left:2px solid var(--oro);padding-left:24px;margin:30px 0}
+.sobre p{color:var(--gris);margin-bottom:18px}
+.firma{display:flex;align-items:center;gap:18px;margin-top:30px}
+.firma img{height:62px}
+.firma span{font-size:13px;letter-spacing:.18em;text-transform:uppercase;color:var(--navy)}
+
+/* SERVICIOS */
+.serv-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--linea);border:1px solid var(--linea);margin-top:56px}
+.serv{background:var(--marfil);padding:40px 34px;transition:.3s}
+.serv:hover{background:#fff}
+.serv svg{width:34px;height:34px;stroke:var(--oro-p);fill:none;stroke-width:1.3;margin-bottom:22px}
+.serv h3{font-size:20px;margin-bottom:10px}
+.serv p{font-size:15.5px;color:var(--gris)}
+
+/* BANDA FOTO */
+.banda{position:relative;padding:150px 0;color:#fff;background:url(canal.webp) center/cover fixed}
+.banda::before{content:"";position:absolute;inset:0;background:rgba(17,28,51,.78)}
+.banda .wrap{position:relative;text-align:center}
+.banda p.big{font-family:'Cormorant Garamond',serif;font-size:clamp(30px,4vw,48px);line-height:1.25;max-width:900px;margin:0 auto 22px}
+.banda p.big em{color:var(--oro-c)}
+.banda small{letter-spacing:.3em;text-transform:uppercase;color:var(--oro);font-size:12px}
+.chips{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-top:40px}
+.chips span{border:1px solid rgba(232,199,122,.45);padding:9px 18px;border-radius:40px;font-size:14px;color:#e9e3d2;letter-spacing:.05em}
+
+/* TASACION FORM */
+.tasa{background:var(--marfil)}
+.tasa-grid{display:grid;grid-template-columns:1fr 1.05fr;gap:70px;align-items:start}
+.tasa ul.check{list-style:none;margin-top:28px}
+.tasa ul.check li{padding:12px 0 12px 32px;position:relative;border-bottom:1px solid var(--linea);color:var(--tinta)}
+.tasa ul.check li::before{content:"";position:absolute;left:2px;top:19px;width:14px;height:7px;border-left:1.6px solid var(--oro-p);border-bottom:1.6px solid var(--oro-p);transform:rotate(-45deg)}
+form.card{background:#fff;padding:44px;border-top:3px solid var(--oro);box-shadow:0 30px 60px -35px rgba(27,42,74,.35)}
+form.card h3{font-family:'Cormorant Garamond',serif;font-size:32px;margin-bottom:6px}
+form.card p.sub{color:var(--gris);font-size:15px;margin-bottom:26px}
+.f2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+label{display:block;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--navy);margin-bottom:16px;font-weight:500}
+input,select,textarea{display:block;width:100%;margin-top:8px;padding:13px 14px;border:1px solid var(--linea);background:var(--marfil);font:inherit;font-size:16px;color:var(--tinta);border-radius:2px;letter-spacing:0;text-transform:none}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--oro)}
+textarea{min-height:90px;resize:vertical}
+form.card .btn{width:100%;justify-content:center;margin-top:8px}
+.legal{font-size:12.5px;color:var(--gris);margin-top:14px;text-align:center}
+
+/* FAQ */
+.faq-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:70px}
+details{border-bottom:1px solid var(--linea);padding:24px 0}
+summary{cursor:pointer;list-style:none;font-size:19px;color:var(--navy);display:flex;justify-content:space-between;gap:20px;font-weight:500}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--oro-p);font-size:26px;line-height:1;transition:.3s}
+details[open] summary::after{transform:rotate(45deg)}
+details p{color:var(--gris);margin-top:12px;max-width:640px}
+
+/* CONTACTO / FOOTER */
+.contacto{background:var(--navy-d);color:#fff;padding:110px 0 0}
+.contacto h2{color:#fff}
+.contacto h2 em{color:var(--oro-c)}
+.c-grid{display:grid;grid-template-columns:1.2fr 1fr;gap:70px;padding-bottom:90px;border-bottom:1px solid rgba(255,255,255,.1)}
+.datos div{padding:18px 0;border-bottom:1px solid rgba(255,255,255,.1)}
+.datos small{display:block;font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:var(--oro)}
+.datos a,.datos span{font-size:20px;color:#fff;text-decoration:none}
+.datos a:hover{color:var(--oro-c)}
+.redes{display:flex;gap:12px;margin-top:26px}
+.redes a{width:46px;height:46px;border:1px solid rgba(232,199,122,.4);display:flex;align-items:center;justify-content:center;border-radius:50%;transition:.25s}
+.redes a:hover{background:var(--oro);border-color:var(--oro)}
+.redes svg{width:19px;height:19px;fill:#fff}
+footer{padding:34px 0;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:16px;font-size:13px;color:#8e98ab}
+footer .tg{letter-spacing:.3em;color:var(--oro);font-size:11px;text-transform:uppercase}
+
+/* WA + LIGHTBOX */
+.wa{position:fixed;right:22px;bottom:22px;z-index:60;width:62px;height:62px;border-radius:50%;background:#25D366;display:flex;align-items:center;justify-content:center;box-shadow:0 10px 28px rgba(0,0,0,.3);transition:.25s}
+.wa:hover{transform:scale(1.07)}
+.wa svg{width:32px;height:32px;fill:#fff}
+.lb{position:fixed;inset:0;background:rgba(10,16,30,.94);z-index:90;display:none;align-items:center;justify-content:center;padding:30px}
+.lb.on{display:flex}
+.lb img{max-height:86vh;max-width:92vw;box-shadow:0 20px 60px rgba(0,0,0,.5)}
+.lb button{position:absolute;background:none;border:0;color:#fff;font-size:40px;cursor:pointer;padding:16px;line-height:1}
+.lb .x{top:10px;right:16px}.lb .prev{left:10px}.lb .next{right:10px}
+.lb .cap{position:absolute;bottom:22px;left:0;right:0;text-align:center;color:#c3cad8;font-size:14px;letter-spacing:.1em}
+
+@media(max-width:980px){
+ .menu a:not(.btn){display:none}
+ .trust{grid-template-columns:1fr 1fr}
+ .metodo .head,.dest-grid,.sobre-grid,.tasa-grid,.faq-grid,.c-grid{grid-template-columns:1fr;gap:44px}
+ .pasos,.cartera-grid,.serv-grid{grid-template-columns:1fr 1fr}
+ section{padding:84px 0}
+ .banda{background-attachment:scroll}
+}
+@media(max-width:620px){
+ .wrap{padding:0 20px}
+ .logo img{height:40px}
+ .logo b{font-size:14px;white-space:nowrap}
+ .logo small{font-size:8.5px;letter-spacing:.2em;white-space:nowrap}
+ .logo{gap:10px}
+ .pasos,.cartera-grid,.serv-grid,.f2,.ficha dl{grid-template-columns:1fr}
+ .galeria{grid-template-rows:220px 120px}
+ .hero .wrap{padding-bottom:40px}
+ form.card{padding:30px 22px}
+ .retrato::before{display:none}
+}
+@media (prefers-reduced-motion:reduce){.hero .bg{animation:none;transform:none}.reveal{opacity:1;transform:none;transition:none}}
+</style>
+</head>
+<body>
+
+<header class="nav" id="nav">
+ <div class="wrap">
+  <a class="logo" href="#inicio" aria-label="Inicio"><img src="mono_oro.webp" alt=""><span><b>CRISTIAN TRONCOSO</b><small>Corredor de Propiedades</small></span></a>
+  <nav class="menu">
+   <a href="#metodo">Método</a>
+   <a href="#propiedades">Propiedades</a>
+   <a href="#sobre-mi">Sobre mí</a>
+   <a href="#tasacion">Tasación</a>
+   <a class="btn btn-oro" href="https://wa.me/56940694071?text=Hola%20Cristian%2C%20te%20escribo%20desde%20tu%20sitio%20web">WhatsApp</a>
+  </nav>
+ </div>
+</header>
+
+<section class="hero on-dark" id="inicio" style="padding:0">
+ <div class="bg" role="img" aria-label="Parcela en la Región del Maule"></div>
+ <div class="wrap">
+  <div class="kicker">Talca · Región del Maule</div>
+  <h1>Su propiedad, vendida con la <em>certeza</em> de saber exactamente qué se firma.</h1>
+  <p>Corredor de propiedades independiente. Antes de publicar reviso el título completo, y los defectos se declaran por escrito antes de cada visita.</p>
+  <div class="ctas">
+   <a class="btn btn-oro" href="#tasacion">Tasar mi propiedad</a>
+   <a class="btn btn-line" href="#propiedades">Ver propiedades</a>
+  </div>
+  <div class="trust">
+   <div><b>Estudio de título</b>Dominio, hipotecas y prohibiciones revisados antes de publicar.</div>
+   <div><b>Defectos declarados</b>Por escrito, antes de la visita. Sin sorpresas en notaría.</div>
+   <div><b>Respuesta &lt; 60 min</b>En horario hábil, directo con el corredor.</div>
+   <div><b>GRECOP Maule</b>Miembro de la delegación regional de ACOP.</div>
+  </div>
+ </div>
+</section>
+
+<section class="metodo" id="metodo">
+ <div class="wrap">
+  <div class="head reveal">
+   <div>
+    <div class="kicker">El método</div>
+    <h2>Rigor de obra aplicado a <em>su patrimonio.</em></h2>
+   </div>
+   <p class="lead">Veinte años supervisando operaciones y contratos en minería y construcción, en Chile y Canadá, me enseñaron una cosa: las decisiones grandes necesitan proceso y respaldo, no solo buena voluntad.</p>
+  </div>
+  <div class="pasos">
+   <div class="paso reveal"><div class="n">I</div><h3>Estudio de título</h3><p>Dominio vigente, hipotecas, prohibiciones y regularizaciones. Si algo falta, se lo informo por escrito antes de publicar.</p></div>
+   <div class="paso reveal"><div class="n">II</div><h3>Precio con comparables</h3><p>Tasación referencial con ventas reales de la zona. Un precio que se pueda defender frente al comprador y al banco.</p></div>
+   <div class="paso reveal"><div class="n">III</div><h3>Publicación multicanal</h3><p>Fotografía, video vertical, portales, redes y anuncios segmentados. Cada visita llega filtrada.</p></div>
+   <div class="paso reveal"><div class="n">IV</div><h3>Hasta la inscripción</h3><p>Promesa, escritura, banco y Conservador. Lo acompaño hasta que la propiedad queda inscrita.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="destacada on-dark" id="propiedades">
+ <div class="wrap">
+  <div class="dest-grid">
+   <div class="reveal">
+    <div class="galeria" id="galeria">
+     <button data-i="0"><img src="vlc_living.webp" alt="Living-comedor de punta a punta"><span class="badge">Destacada</span></button>
+     <button data-i="1"><img src="vlc_fachada.webp" alt="Fachada con estacionamiento cubierto"></button>
+     <button data-i="2"><img src="vlc_comedor.webp" alt="Comedor integrado a la cocina"></button>
+     <button data-i="3"><img src="vlc_cocina.webp" alt="Cocina con espacio de trabajo"></button>
+     <button data-i="4"><img src="vlc_patio.webp" alt="Patio techado"></button>
+    </div>
+   </div>
+   <div class="ficha reveal">
+    <div class="kicker">Casa en venta · Talca</div>
+    <h2 style="margin-bottom:4px">Villa <em>Las Casas</em></h2>
+    <div class="precio">UF 2.250</div>
+    <dl>
+     <div><dt>Construidos</dt><dd>120 m² con recepción</dd></div>
+     <div><dt>Terreno</dt><dd>200 m²</dd></div>
+     <div><dt>Estacionamiento</dt><dd>Cubierto, 2 autos</dd></div>
+     <div><dt>Extras</dt><dd>Patio techado</dd></div>
+    </dl>
+    <p class="desc">Living-comedor de punta a punta, cocina con espacio de trabajo, estufa a leña y aire acondicionado, y patio techado para asados. Fotos reales de la propiedad.</p>
+    <a class="btn btn-oro" href="https://wa.me/56940694071?text=Hola%20Cristian%2C%20me%20interesa%20la%20casa%20de%20Villa%20Las%20Casas%20(UF%202.250).%20%C2%BFTienes%20horario%20de%20visita%3F">Agendar visita</a>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="cartera">
+ <div class="wrap">
+  <div class="reveal">
+   <div class="kicker">Cartera disponible</div>
+   <h2>Casas, parcelas y terrenos <em>en el Maule.</em></h2>
+   <p class="lead">Precios de publicación. Pida la ficha completa, con fotos, antecedentes legales y defectos declarados.</p>
+  </div>
+  <div class="cartera-grid">
+   <article class="prop reveal"><div class="top foto" style="background-image:url(colbun.webp)"><span class="tipo">Parcela con casa · Colbún</span></div><div class="body">
+    <h3>Precordillera, a 10 min del Lago Colbún</h3>
+    <ul><li>Parcela de 5.000 m²</li><li>Casa de 172 m², 4 dormitorios, 3 baños</li><li>A 5 min de las Termas de Panimávida</li><li>Bosque de eucaliptus propio</li></ul>
+    <div class="nota">Se declara: construcción en regularización, sin derechos de agua y piscina por reparar.</div>
+    <div class="row"><span class="precio">3.600 UF</span><a class="go" href="https://wa.me/56940694071?text=Hola%20Cristian%2C%20quiero%20la%20ficha%20de%20la%20parcela%20de%20Colb%C3%BAn">Pedir ficha →</a></div></div></article>
+   <article class="prop reveal"><div class="top foto" style="background-image:url(duao.webp)"><span class="tipo">Parcela con casa · Duao, Maule</span></div><div class="body">
+    <h3>Parcela de 7.000 m² en Duao</h3>
+    <ul><li>Casa de 138 m², 5 dormitorios</li><li>Galpón de 119 m², bodega y leñera</li><li>Acciones de agua de regadío</li><li>Cierre perimetral completo</li></ul>
+    <div class="nota">Dos precios: UF 5.250 en su estado actual o UF 5.360 con la construcción regularizada.</div>
+    <div class="row"><span class="precio">UF 5.250</span><a class="go" href="https://wa.me/56940694071?text=Hola%20Cristian%2C%20quiero%20la%20ficha%20de%20la%20parcela%20de%20Duao">Pedir ficha →</a></div></div></article>
+   <article class="prop reveal"><div class="top foto" style="background-image:url(cipres.webp)"><span class="tipo">Terreno rural · Curicó</span></div><div class="body">
+    <h3>48,57 ha en la precordillera</h3>
+    <ul><li>48,57 hectáreas según SII, 2 roles</li><li>Vista abierta a la cordillera y bosque nativo</li><li>Luz de media tensión a 800 m</li><li>Situación legal al día</li></ul>
+    <div class="nota">Se declara: el predio tiene quebradas; la superficie útil se confirma con topografía.</div>
+    <div class="row"><span class="precio">4.999 UF</span><a class="go" href="https://wa.me/56940694071?text=Hola%20Cristian%2C%20quiero%20antecedentes%20del%20terreno%20de%2048%20ha%20en%20Curic%C3%B3">Pedir ficha →</a></div></div></article>
+   <article class="prop reveal"><div class="top foto" style="background-image:url(vilches.webp)"><span class="tipo">Parcela · San Clemente</span></div><div class="body">
+    <h3>Los Montes, camino a Vilches</h3>
+    <ul><li>1 hectárea (10.000 m²)</li><li>Casa de 120 m² + cabaña</li><li>Construcción para almacén en el frente</li><li>3.000 m² de bosque nativo</li></ul>
+    <div class="row"><span class="precio">5.000 UF</span><a class="go" href="https://wa.me/56940694071?text=Hola%20Cristian%2C%20quiero%20la%20ficha%20de%20la%20parcela%20de%20Vilches">Pedir ficha →</a></div></div></article>
+   <article class="prop reveal"><div class="top foto" style="background-image:url(elcanelo.webp)"><span class="tipo">Casa con terreno · Maule</span></div><div class="body">
+    <h3>Sector El Canelo</h3>
+    <ul><li>Sitio de 730 m², cierre perimetral y portón corredera</li><li>Casa de madera de 70 m², 4 dormitorios, 1 baño</li><li>Cocina sólida de 35 m² y galería cerrada de 25 m²</li><li>Canal de regadío todo el año, noria y frutales</li></ul>
+    <div class="row"><span class="precio">UF 1.756</span><a class="go" href="https://wa.me/56940694071?text=Hola%20Cristian%2C%20quiero%20la%20ficha%20de%20la%20casa%20de%20El%20Canelo">Pedir ficha →</a></div></div></article>
+   <article class="prop reveal"><div class="top"><span class="tipo">Casa · Talca</span></div><div class="body">
+    <h3>Av. 16 Sur, Talca</h3>
+    <ul><li>Casa de 1 piso, 2 dormitorios, 1 baño</li><li>8,5 m de frente a la avenida</li><li>Patio techado con radier y bodega</li><li>Terreno posterior libre para ampliar</li></ul>
+    <div class="nota">Uso comercial sujeto a verificación municipal.</div>
+    <div class="row"><span class="precio">UF 1.900</span><a class="go" href="https://wa.me/56940694071?text=Hola%20Cristian%2C%20quiero%20la%20ficha%20de%20la%20casa%20de%20Av.%2016%20Sur">Pedir ficha →</a></div></div></article>
+   <article class="prop reveal"><div class="top"><span class="tipo">Casa · Talca norte</span></div><div class="body">
+    <h3>Villa Don Gonzalo</h3>
+    <ul><li>1 dormitorio, 1 baño</li><li>Estacionamiento techado para 2 autos</li><li>Bodega ampliable a 2° dormitorio</li><li>Preparada para 2° piso</li></ul>
+    <div class="row"><span class="precio">1.220 UF</span><a class="go" href="https://wa.me/56940694071?text=Hola%20Cristian%2C%20quiero%20la%20ficha%20de%20la%20casa%20de%20Villa%20Don%20Gonzalo">Pedir ficha →</a></div></div></article>
+   <article class="prop reveal"><div class="top"><span class="tipo">Terreno comercial · Talca centro</span></div><div class="body">
+    <h3>4 Sur con 10 Oriente</h3>
+    <ul><li>1.000 m² (18 × 52 m)</li><li>Zona principal de negocios</li><li>A 3 cuadras del mall</li><li>Tasación y estudio de mercado disponibles</li></ul>
+    <div class="row"><span class="precio">$350.000.000</span><a class="go" href="https://wa.me/56940694071?text=Hola%20Cristian%2C%20quiero%20antecedentes%20del%20terreno%20de%204%20Sur%20con%2010%20Oriente">Pedir ficha →</a></div></div></article>
+   <article class="prop reveal"><div class="top foto" style="background-image:url(tulipanes.webp)"><span class="tipo">Casa esquina · San Rafael</span></div><div class="body">
+    <h3>Villa Bicentenario, San Rafael</h3>
+    <ul><li>Casa esquina de 60 m² construidos</li><li>Terreno de 126 m²</li><li>2 dormitorios, 1 baño</li><li>Cobertizo y bodega techada</li></ul>
+    <div class="row"><span class="precio">$65.000.000</span><a class="go" href="https://wa.me/56940694071?text=Hola%20Cristian%2C%20quiero%20la%20ficha%20de%20la%20casa%20en%20San%20Rafael">Pedir ficha →</a></div></div></article>
+   <article class="prop reveal"><div class="top foto" style="background-image:url(huilliborgoa.webp)"><span class="tipo">Parcela con casa · San Rafael</span></div><div class="body">
+    <h3>Huilliborgoa, Ruta K-120</h3>
+    <ul><li>Parcela de 2,5 hectáreas</li><li>Casa de 120 m²</li><li>Terraza techada con vista al valle</li><li>2 km de camino de ripio desde la Ruta K-120</li></ul>
+    <div class="row"><span class="precio">$60.000.000</span><a class="go" href="https://wa.me/56940694071?text=Hola%20Cristian%2C%20quiero%20la%20ficha%20de%20la%20parcela%20de%20Huilliborgoa">Pedir ficha →</a></div></div></article>
+   <article class="prop reveal busca" style="background:var(--navy);border-color:var(--navy)"><div class="body" style="justify-content:center">
+    <div class="kicker" style="color:var(--oro)">¿Busca algo distinto?</div>
+    <h3 style="color:#fff;font-family:'Cormorant Garamond',serif;font-size:30px;margin:16px 0 14px">Dígame qué necesita y le aviso cuando aparezca.</h3>
+    <p style="color:#c3cad8;font-size:15px;margin-bottom:26px">Comuna, presupuesto y forma de pago. Trabajo también con propiedades que aún no se publican.</p>
+    <a class="btn btn-oro" style="align-self:flex-start" href="https://wa.me/56940694071?text=Hola%20Cristian%2C%20busco%20una%20propiedad%3A%20">Contar lo que busco</a></div></article>
+  </div>
+  <p class="aviso">Disponibilidad y precios sujetos a confirmación. Valores en UF salvo indicación.</p>
+ </div>
+</section>
+
+<section class="sobre" id="sobre-mi">
+ <div class="wrap sobre-grid">
+  <div class="retrato reveal">
+   <img src="cristian.webp" alt="Cristian Troncoso en terreno">
+   <div class="pie">En terreno · <b>Maule</b></div>
+  </div>
+  <div class="reveal">
+   <div class="kicker">Sobre mí</div>
+   <h2>Cristian <em>Troncoso</em></h2>
+   <p>Antes de dedicarme a las propiedades trabajé muchos años supervisando operaciones y contratos, en minería y en construcción, en Chile y en Canadá. Ahí aprendí a trabajar con protocolos: cada paso revisado, cada acuerdo por escrito.</p>
+   <div class="cita">"No busco cerrar una venta rápido. Busco que, años después, esa decisión siga siendo motivo de tranquilidad para quien la tomó."</div>
+   <p>Soy maulino, y esa forma de trabajar es la que traigo de vuelta a mi región. Para usted significa algo simple: sabe en qué etapa va su negocio, los plazos se cumplen y siempre hay alguien que responde. Lo acompaño de Talca a la precordillera, con la misma dedicación en una casa de villa que en una parcela.</p>
+   <div class="firma"><img src="mono_oro.webp" alt=""><span>Corredor de Propiedades<br>Talca · Región del Maule</span></div>
+  </div>
+ </div>
+</section>
+
+<section class="servicios">
+ <div class="wrap">
+  <div class="reveal">
+   <div class="kicker">Servicios</div>
+   <h2>Todo el proceso, <em>con un solo responsable.</em></h2>
+  </div>
+  <div class="serv-grid">
+   <div class="serv reveal"><svg viewBox="0 0 24 24"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg><h3>Compraventa</h3><p>Casas, departamentos, parcelas y terrenos. Contrato de corretaje por escrito y comisión clara desde el primer día.</p></div>
+   <div class="serv reveal"><svg viewBox="0 0 24 24"><circle cx="8" cy="12" r="4"/><path d="M12 12h9M18 12v3M21 12v2"/></svg><h3>Arriendo</h3><p>Búsqueda y evaluación de arrendatarios, contrato y entrega con inventario.</p></div>
+   <div class="serv reveal"><svg viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="18" rx="1"/><path d="M8 8h8M8 12h8M8 16h5"/></svg><h3>Administración</h3><p>Cobro, rendición mensual, mantenciones y relación con el arrendatario.</p></div>
+   <div class="serv reveal"><svg viewBox="0 0 24 24"><path d="M12 3v18M5 8h14M7 8l-3 6h6zM17 8l-3 6h6z"/></svg><h3>Tasaciones</h3><p>Valor referencial con comparables reales de la zona, para vender, comprar o decidir.</p></div>
+   <div class="serv reveal"><svg viewBox="0 0 24 24"><path d="M9 12l2 2 4-4"/><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/></svg><h3>Regularización</h3><p>Orientación y coordinación para recepción final y regularización de construcciones.</p></div>
+   <div class="serv reveal"><svg viewBox="0 0 24 24"><path d="M4 20h16M6 20V9l6-5 6 5v11"/><path d="M10 20v-5h4v5"/></svg><h3>Posesión efectiva</h3><p>Guía para herederos que necesitan ordenar la propiedad antes de vender.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="banda on-dark">
+ <div class="wrap reveal">
+  <small>Zonas de trabajo</small>
+  <p class="big" style="margin-top:22px">Conozco el terreno <em>porque lo recorro.</em></p>
+  <div class="chips">
+   <span>Talca</span><span>Colbún</span><span>San Clemente</span><span>Vilches</span><span>Linares</span><span>San Javier</span><span>Maule</span><span>Pelarco</span><span>Pencahue</span><span>Yerbas Buenas</span><span>Lago Machicura</span><span>Panimávida</span>
+  </div>
+ </div>
+</section>
+
+<section class="tasa" id="tasacion">
+ <div class="wrap tasa-grid">
+  <div class="reveal">
+   <div class="kicker">¿Vende o arrienda?</div>
+   <h2>Sepa cuánto vale su propiedad <em>antes de decidir.</em></h2>
+   <p class="lead">Cuénteme dónde está y qué quiere lograr. Le respondo en menos de 60 minutos en horario hábil.</p>
+   <ul class="check">
+    <li>Precio referencial con ventas reales de la zona</li>
+    <li>Revisión preliminar de los antecedentes del título</li>
+    <li>Plan de publicación y plazos realistas</li>
+    <li>Sin costo y sin compromiso</li>
+   </ul>
+  </div>
+  <form class="card reveal" id="formTasa">
+   <h3>Solicitar tasación</h3>
+   <p class="sub">Se abrirá WhatsApp con sus datos listos para enviar.</p>
+   <div class="f2">
+    <label>Nombre<input name="nombre" required autocomplete="name"></label>
+    <label>Comuna<input name="comuna" required placeholder="Ej: Talca"></label>
+   </div>
+   <div class="f2">
+    <label>Tipo de propiedad<select name="tipo"><option>Casa</option><option>Departamento</option><option>Parcela</option><option>Terreno</option><option>Local u oficina</option></select></label>
+    <label>Quiero<select name="op"><option>Vender</option><option>Arrendar</option><option>Que la administren</option></select></label>
+   </div>
+   <label>Detalles (opcional)<textarea name="det" placeholder="m², dormitorios, estado, plazos..."></textarea></label>
+   <button class="btn btn-navy" type="submit">Enviar por WhatsApp</button>
+   <p class="legal">Sus datos se usan solo para responder esta solicitud.</p>
+  </form>
+ </div>
+</section>
+
+<section class="faq" style="background:#fff">
+ <div class="wrap faq-grid">
+  <div class="reveal">
+   <div class="kicker">Preguntas frecuentes</div>
+   <h2>Lo que más <em>me preguntan.</em></h2>
+  </div>
+  <div class="reveal">
+   <details><summary>¿Hace estudio de título antes de publicar?</summary><p>Sí. Reviso dominio vigente, hipotecas, prohibiciones y regularizaciones. Si algo falta, se lo informo por escrito y vemos cómo resolverlo antes de salir al mercado.</p></details>
+   <details><summary>¿Qué significa "defectos declarados"?</summary><p>Todo lo que el comprador debe saber (una piscina por reparar, una ampliación sin recepción, falta de derechos de agua) se declara por escrito antes de la visita. Así no se cae el negocio en la notaría.</p></details>
+   <details><summary>¿Trabaja con parcelas y terrenos rurales?</summary><p>Sí. Parcelas en Colbún, Lago Machicura, Vilches, San Clemente, Linares y alrededores, incluida la revisión de derechos de agua cuando corresponde.</p></details>
+   <details><summary>Vivo fuera de Talca o del país. ¿Puede ayudarme?</summary><p>Sí. Atiendo presencial en Talca y por videollamada. Coordino visitas, documentos y firma para propietarios que no están en la región.</p></details>
+   <details><summary>¿Cómo agendo una visita?</summary><p>Escríbame por WhatsApp al +56 9 4069 4071 con la propiedad que le interesa. Le envío la ficha, fotos y los horarios disponibles.</p></details>
+  </div>
+ </div>
+</section>
+
+<section class="contacto on-dark" id="contacto">
+ <div class="wrap">
+  <div class="c-grid">
+   <div class="reveal">
+    <div class="kicker">Contacto</div>
+    <h2>Conversemos sobre <em>su propiedad.</em></h2>
+    <p style="color:#c3cad8;font-weight:300;max-width:520px;margin-bottom:34px">Atención directa con el corredor, sin intermediarios. Presencial en Talca o por videollamada.</p>
+    <a class="btn btn-oro" href="https://wa.me/56940694071?text=Hola%20Cristian%2C%20te%20escribo%20desde%20tu%20sitio%20web">Escribir por WhatsApp</a>
+   </div>
+   <div class="datos reveal">
+    <div><small>WhatsApp</small><a href="https://wa.me/56940694071">+56 9 4069 4071</a></div>
+    <div><small>Correo</small><a href="mailto:ctroncosoc5@gmail.com">ctroncosoc5@gmail.com</a></div>
+    <div><small>Oficina</small><span>2 Sur 870, Of. 1007, Talca</span></div>
+    <div class="redes">
+     <a href="https://www.instagram.com/cr.troncoso" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24"><path d="M12 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10zm0 8.2A3.2 3.2 0 1 1 12 8.8a3.2 3.2 0 0 1 0 6.4zM17.3 5.5a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4zM12 2.2c2.7 0 3 0 4 .1 2.7.1 4 1.4 4.1 4.1.1 1 .1 1.3.1 4s0 3-.1 4c-.1 2.7-1.4 4-4.1 4.1-1 .1-1.3.1-4 .1s-3 0-4-.1c-2.7-.1-4-1.4-4.1-4.1-.1-1-.1-1.3-.1-4s0-3 .1-4C4 3.7 5.3 2.4 8 2.3c1-.1 1.3-.1 4-.1z"/></svg></a>
+     <a href="https://www.facebook.com/profile.php?id=61595441684836" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24"><path d="M14 8V6.5c0-.8.2-1.3 1.4-1.3H17V2.3c-.3 0-1.2-.1-2.3-.1-2.3 0-3.8 1.4-3.8 3.9V8H8.3v3.3h2.6V22H14V11.3h2.6l.4-3.3z"/></svg></a>
+     <a href="https://www.tiktok.com/@corredor.propiedades" target="_blank" rel="noopener" aria-label="TikTok"><svg viewBox="0 0 24 24"><path d="M16.6 2h-3.2v13.3a2.9 2.9 0 1 1-2-2.8V9.2a6.1 6.1 0 1 0 5.2 6V8.6a7.6 7.6 0 0 0 4.4 1.4V6.8a4.4 4.4 0 0 1-4.4-4.8z"/></svg></a>
+    </div>
+   </div>
+  </div>
+  <footer>
+   <a class="logo" href="#inicio"><img src="mono_oro.webp" alt=""><span><b>CRISTIAN TRONCOSO</b><small>Corredor de Propiedades</small></span></a>
+   <span class="tg">Confianza que protege su patrimonio</span>
+   <span>© 2026 Cristian Troncoso · Corredor de Propiedades</span>
+  </footer>
+ </div>
+</section>
+
+<a class="wa" href="https://wa.me/56940694071?text=Hola%20Cristian%2C%20te%20escribo%20desde%20tu%20sitio%20web" aria-label="Escribir por WhatsApp"><svg viewBox="0 0 32 32"><path d="M16 3C8.8 3 3 8.7 3 15.8c0 2.5.7 4.9 2 7L3 29l6.4-2c2 1.1 4.3 1.7 6.6 1.7 7.2 0 13-5.7 13-12.8S23.2 3 16 3zm0 23.4c-2.1 0-4.1-.6-5.8-1.7l-.4-.3-3.8 1.2 1.2-3.7-.3-.4c-1.2-1.8-1.9-3.9-1.9-6 0-5.9 4.9-10.7 10.9-10.7s10.9 4.8 10.9 10.7S22 26.4 16 26.4zm6-8c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7.1c-.3-.2-1.4-.5-2.6-1.6-1-.9-1.6-1.9-1.8-2.2s0-.5.1-.6l.5-.6c.2-.2.2-.4.3-.6.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4s-1.2 1.1-1.2 2.7 1.2 3.1 1.4 3.4c.2.2 2.4 3.6 5.8 5 .8.3 1.4.5 1.9.7.8.3 1.6.2 2.2.1.7-.1 1.9-.8 2.2-1.5.3-.7.3-1.4.2-1.5-.1-.2-.3-.3-.6-.4z"/></svg></a>
+
+<div class="lb" id="lb"><button class="x" aria-label="Cerrar">×</button><button class="prev" aria-label="Anterior">‹</button><img alt=""><button class="next" aria-label="Siguiente">›</button><div class="cap"></div></div>
+
+<script>
+(function(){
+ var nav=document.getElementById('nav');
+ function onS(){nav.classList.toggle('solid',scrollY>40)}
+ addEventListener('scroll',onS,{passive:true});onS();
+ var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12});
+ document.querySelectorAll('.reveal').forEach(function(el){io.observe(el)});
+ // lightbox
+ var extra=[{s:'vlc_dormitorio.webp',a:'Dormitorio principal'}];
+ var items=[].slice.call(document.querySelectorAll('#galeria img')).map(function(i){return{s:i.getAttribute('src'),a:i.alt}}).concat(extra);
+ var lb=document.getElementById('lb'),li=lb.querySelector('img'),cap=lb.querySelector('.cap'),k=0;
+ function show(n){k=(n+items.length)%items.length;li.src=items[k].s;li.alt=items[k].a;cap.textContent=items[k].a+'  ·  '+(k+1)+' / '+items.length;lb.classList.add('on')}
+ document.querySelectorAll('#galeria button').forEach(function(b){b.onclick=function(){show(+b.dataset.i)}});
+ lb.querySelector('.x').onclick=function(){lb.classList.remove('on')};
+ lb.querySelector('.prev').onclick=function(e){e.stopPropagation();show(k-1)};
+ lb.querySelector('.next').onclick=function(e){e.stopPropagation();show(k+1)};
+ lb.onclick=function(e){if(e.target===lb)lb.classList.remove('on')};
+ addEventListener('keydown',function(e){if(!lb.classList.contains('on'))return;if(e.key==='Escape')lb.classList.remove('on');if(e.key==='ArrowLeft')show(k-1);if(e.key==='ArrowRight')show(k+1)});
+ // form -> WhatsApp
+ document.getElementById('formTasa').onsubmit=function(e){
+  e.preventDefault();var f=e.target;
+  var t='Hola Cristian, quiero una tasación.\n\nNombre: '+f.nombre.value+'\nComuna: '+f.comuna.value+'\nPropiedad: '+f.tipo.value+'\nQuiero: '+f.op.value+(f.det.value?'\nDetalles: '+f.det.value:'');
+  window.open('https://wa.me/56940694071?text='+encodeURIComponent(t),'_blank');
+ };
+})();
+</script>
+</body>
+</html>
