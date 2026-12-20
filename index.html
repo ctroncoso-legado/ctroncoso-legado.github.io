@@ -2,11 +2,12 @@
 <html lang="es-CL">
 <head>
 <meta charset="utf-8">
-<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-PCBVD578"></script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-LKZ2BGEDZE"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
+  gtag('config', 'G-LKZ2BGEDZE');
 </script>
 
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -530,7 +531,7 @@ footer .tg{letter-spacing:.3em;color:var(--oro);font-size:11px;text-transform:up
  addEventListener('keydown',function(e){if(!lb.classList.contains('on'))return;if(e.key==='Escape')lb.classList.remove('on');if(e.key==='ArrowLeft')show(k-1);if(e.key==='ArrowRight')show(k+1)});
 
  // medición de contactos
- document.addEventListener('click',function(e){var a=e.target.closest('a[href*="wa.me"]');if(a){var p=(a.closest('.prop')||{}).querySelector?a.closest('.prop').querySelector('h3'):null;gtag('event','contacto_whatsapp',{propiedad:p?p.textContent:'general'});}});
+ document.addEventListener('click',function(e){var a=e.target.closest('a[href*="wa.me"]');if(a){var p=(a.closest('.prop')||{}).querySelector?a.closest('.prop').querySelector('h3'):null;gtag('event','contacto_whatsapp',{propiedad:p?p.textContent:'general'});}if(e.target.closest('a[href*="calendar.app.google"]'))gtag('event','agendar_evaluacion');});
  // form -> WhatsApp
  document.getElementById('formTasa').onsubmit=function(e){
   e.preventDefault();var f=e.target;gtag('event','solicitud_tasacion',{comuna:f.comuna.value,tipo:f.tipo.value,operacion:f.op.value});
